@@ -36,7 +36,7 @@ signing.password=
 signing.secretKeyRingFile=/{yourHomeRepertoire}/.gnupg/secring.gpg
 ```
 ## Upload
-Run this command in the project root directorie :
+Run this command in the project root directory :
 ```
 ./gradlew uploadArchives
 ```
