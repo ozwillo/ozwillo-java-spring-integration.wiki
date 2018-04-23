@@ -1,6 +1,6 @@
 In order to easily use this library, we have deployed it in a remote repository. We use Maven Central for that.
 
-# Fist publication
+# First publication
 Follow this [official guide](http://central.sonatype.org/pages/ossrh-guide.html)
 
 # Upload new version
