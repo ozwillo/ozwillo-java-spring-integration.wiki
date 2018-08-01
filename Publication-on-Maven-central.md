@@ -38,7 +38,7 @@ signing.secretKeyRingFile=/{yourHomeRepertoire}/.gnupg/secring.gpg
 ## Upload
 Run this command in the project root directory :
 ```
-./gradlew uploadArchives
+./gradlew -PPUBLISH uploadArchives
 ```
 ## Releasing the Deployment
 [Detailed steps](http://central.sonatype.org/pages/releasing-the-deployment.html)
